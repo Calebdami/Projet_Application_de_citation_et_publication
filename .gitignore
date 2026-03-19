@@ -1,0 +1,27 @@
+# Root level
+node_modules
+.env
+uploads/
+*.log
+.DS_Store
+package-lock.json
+
+# Backend
+backend/node_modules
+backend/.env
+backend/logs
+backend/uploads/
+
+# Frontend
+frontend/node_modules
+frontend/.env
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.test.local
+frontend/.env.production.local
+frontend/dist
+frontend/.coverage
+
+# Old client (if exists)
+client/node_modules
+client/dist
