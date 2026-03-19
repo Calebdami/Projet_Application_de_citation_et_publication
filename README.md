@@ -2,6 +2,10 @@
 
 A modern, responsive quote-sharing application built with Node.js, Express, MongoDB, and Vue.js. Users can post quotes, like, comment, bookmark, and discover inspiring content from the community.
 
+![Texte alternatif](./frontend/src/assets/C1.png)
+![Texte alternatif](./frontend/src/assets/C2.png)
+![Texte alternatif](./frontend/src/assets/C3.png)
+
 ## Features
 
 ### 🚀 Core Features
